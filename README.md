@@ -1,5 +1,7 @@
 # ComfyUI-GLM_Image
 
+> **Recent changes (2026-11-29).** Example workflow rebuilt to wire the GLM VAE/CLIP/MODEL loaders into the GLM sampler (it had fed core nodes it doesn't connect to); 50 steps per the model card. Every node has input + output tooltips.
+
 ComfyUI custom nodes for **GLM-Image** (Zhipu AI / `zai-org/GLM-Image` and SDNQ-quantized variants such as `Disty0/GLM-Image-SDNQ-4bit-dynamic`) via Hugging Face `diffusers`.
 
 ## What this pack does
