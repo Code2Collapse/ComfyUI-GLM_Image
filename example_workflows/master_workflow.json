@@ -1,876 +1,243 @@
 {
-  "id": "00000000-0000-0000-0000-000000000000",
-  "revision": 0,
-  "last_node_id": 5,
-  "last_link_id": 4,
-  "nodes": [
+ "last_node_id": 5,
+ "last_link_id": 4,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "GLMImageVAELoader",
+   "pos": [
+    40,
+    40
+   ],
+   "size": [
+    320,
+    170
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
     {
-      "id": 1,
-      "type": "GLMImageVAELoader",
-      "pos": [
-        40,
-        40
-      ],
-      "size": [
-        270,
-        178
-      ],
-      "flags": {},
-      "order": 0,
-      "mode": 0,
-      "showAdvanced": null,
-      "inputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "model_id",
-          "locked": null,
-          "name": "model_id",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "model_id"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "dtype",
-          "locked": null,
-          "name": "dtype",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "dtype"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "device",
-          "locked": null,
-          "name": "device",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "device"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "enable_slicing",
-          "locked": null,
-          "name": "enable_slicing",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "enable_slicing"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "enable_tiling",
-          "locked": null,
-          "name": "enable_tiling",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "enable_tiling"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "allow_download",
-          "locked": null,
-          "name": "allow_download",
-          "nameLocked": null,
-          "removable": null,
-          "shape": 7,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "allow_download"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "vae",
-          "locked": null,
-          "name": "vae",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "GLMIMAGE_VAE",
-          "pos": null,
-          "slot_index": null,
-          "links": [
-            1
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GLMImageVAELoader"
-      },
-      "widgets_values": [
-        "[HF Hub] zai-org/GLM-Image",
-        "bf16",
-        "cuda",
-        true,
-        true,
-        false
-      ],
-      "widgets_values_named": {
-        "model_id": "[HF Hub] zai-org/GLM-Image",
-        "dtype": "bf16",
-        "device": "cuda",
-        "enable_slicing": true,
-        "enable_tiling": true,
-        "allow_download": false
-      },
-      "color": "#12132f",
-      "bgcolor": "#0c0d23"
-    },
-    {
-      "id": 2,
-      "type": "GLMImageCLIPLoader",
-      "pos": [
-        40,
-        260
-      ],
-      "size": [
-        330.3892120361328,
-        130
-      ],
-      "flags": {},
-      "order": 1,
-      "mode": 0,
-      "showAdvanced": null,
-      "inputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "model_id",
-          "locked": null,
-          "name": "model_id",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "model_id"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "dtype",
-          "locked": null,
-          "name": "dtype",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "dtype"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "device",
-          "locked": null,
-          "name": "device",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "device"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "allow_download",
-          "locked": null,
-          "name": "allow_download",
-          "nameLocked": null,
-          "removable": null,
-          "shape": 7,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "allow_download"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "clip",
-          "locked": null,
-          "name": "clip",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "GLMIMAGE_CLIP",
-          "pos": null,
-          "slot_index": null,
-          "links": [
-            2
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GLMImageCLIPLoader"
-      },
-      "widgets_values": [
-        "[HF Hub] zai-org/GLM-Image",
-        "bf16",
-        "cuda",
-        false
-      ],
-      "widgets_values_named": {
-        "model_id": "[HF Hub] zai-org/GLM-Image",
-        "dtype": "bf16",
-        "device": "cuda",
-        "allow_download": false
-      },
-      "color": "#12132f",
-      "bgcolor": "#0c0d23"
-    },
-    {
-      "id": 3,
-      "type": "GLMImageModelLoader",
-      "pos": [
-        40,
-        440
-      ],
-      "size": [
-        314.84921875,
-        178
-      ],
-      "flags": {},
-      "order": 2,
-      "mode": 0,
-      "showAdvanced": null,
-      "inputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "model_id",
-          "locked": null,
-          "name": "model_id",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "model_id"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "dtype",
-          "locked": null,
-          "name": "dtype",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "dtype"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "device",
-          "locked": null,
-          "name": "device",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "device"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "attention_backend",
-          "locked": null,
-          "name": "attention_backend",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "COMBO",
-          "widget": {
-            "name": "attention_backend"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "attention_slicing",
-          "locked": null,
-          "name": "attention_slicing",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "attention_slicing"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "allow_download",
-          "locked": null,
-          "name": "allow_download",
-          "nameLocked": null,
-          "removable": null,
-          "shape": 7,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "allow_download"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "model",
-          "locked": null,
-          "name": "model",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "GLMIMAGE_MODEL",
-          "pos": null,
-          "slot_index": null,
-          "links": [
-            3
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GLMImageModelLoader"
-      },
-      "widgets_values": [
-        "[HF Hub] zai-org/GLM-Image",
-        "bf16",
-        "cuda",
-        "sdpa",
-        false,
-        false
-      ],
-      "widgets_values_named": {
-        "model_id": "[HF Hub] zai-org/GLM-Image",
-        "dtype": "bf16",
-        "device": "cuda",
-        "attention_backend": "sdpa",
-        "attention_slicing": false,
-        "allow_download": false
-      },
-      "color": "#12132f",
-      "bgcolor": "#0c0d23"
-    },
-    {
-      "id": 4,
-      "type": "GLMImageSeparateSampler",
-      "pos": [
-        460,
-        120
-      ],
-      "size": [
-        400,
-        418
-      ],
-      "flags": {},
-      "order": 3,
-      "mode": 0,
-      "showAdvanced": null,
-      "inputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "vae",
-          "locked": null,
-          "name": "vae",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "GLMIMAGE_VAE",
-          "pos": null,
-          "link": 1
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "clip",
-          "locked": null,
-          "name": "clip",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "GLMIMAGE_CLIP",
-          "pos": null,
-          "link": 2
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "model",
-          "locked": null,
-          "name": "model",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "GLMIMAGE_MODEL",
-          "pos": null,
-          "link": 3
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "image",
-          "locked": null,
-          "name": "image",
-          "nameLocked": null,
-          "removable": null,
-          "shape": 7,
-          "type": "IMAGE",
-          "pos": null,
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "prompt",
-          "locked": null,
-          "name": "prompt",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "STRING",
-          "widget": {
-            "name": "prompt"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "negative_prompt",
-          "locked": null,
-          "name": "negative_prompt",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "STRING",
-          "widget": {
-            "name": "negative_prompt"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "seed",
-          "locked": null,
-          "name": "seed",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "INT",
-          "widget": {
-            "name": "seed"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "steps",
-          "locked": null,
-          "name": "steps",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "INT",
-          "widget": {
-            "name": "steps"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "guidance_scale",
-          "locked": null,
-          "name": "guidance_scale",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "FLOAT",
-          "widget": {
-            "name": "guidance_scale"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "width",
-          "locked": null,
-          "name": "width",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "INT",
-          "widget": {
-            "name": "width"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "height",
-          "locked": null,
-          "name": "height",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "INT",
-          "widget": {
-            "name": "height"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "batch_size",
-          "locked": null,
-          "name": "batch_size",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "INT",
-          "widget": {
-            "name": "batch_size"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "denoise_strength",
-          "locked": null,
-          "name": "denoise_strength",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "FLOAT",
-          "widget": {
-            "name": "denoise_strength"
-          },
-          "link": null
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "free_after",
-          "locked": null,
-          "name": "free_after",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "free_after"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "images",
-          "locked": null,
-          "name": "images",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "IMAGE",
-          "pos": null,
-          "slot_index": null,
-          "links": [
-            4
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GLMImageSeparateSampler"
-      },
-      "widgets_values": [
-        "A lighthouse on a rocky coast at dusk, warm window light, calm sea, 35 mm photograph",
-        "",
-        42,
-        "randomize",
-        4,
-        1.5,
-        512,
-        512,
-        1,
-        1,
-        false
-      ],
-      "widgets_values_named": {
-        "prompt": "A lighthouse on a rocky coast at dusk, warm window light, calm sea, 35 mm photograph",
-        "negative_prompt": "",
-        "seed": 42,
-        "control_after_generate": "randomize",
-        "steps": 4,
-        "guidance_scale": 1.5,
-        "width": 512,
-        "height": 512,
-        "batch_size": 1,
-        "denoise_strength": 1,
-        "free_after": false
-      },
-      "color": "#12132f",
-      "bgcolor": "#0c0d23"
-    },
-    {
-      "id": 5,
-      "type": "SaveImage",
-      "pos": [
-        900,
-        120
-      ],
-      "size": [
-        270,
-        58
-      ],
-      "flags": {},
-      "order": 4,
-      "mode": 0,
-      "showAdvanced": null,
-      "inputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "images",
-          "locked": null,
-          "name": "images",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "IMAGE",
-          "pos": null,
-          "link": 4
-        },
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "filename_prefix",
-          "locked": null,
-          "name": "filename_prefix",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "STRING",
-          "widget": {
-            "name": "filename_prefix"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "color_off": null,
-          "color_on": null,
-          "dir": null,
-          "label": null,
-          "localized_name": "images",
-          "locked": null,
-          "name": "images",
-          "nameLocked": null,
-          "removable": null,
-          "shape": null,
-          "type": "IMAGE",
-          "pos": null,
-          "slot_index": null,
-          "links": null
-        }
-      ],
-      "properties": {},
-      "widgets_values": [
-        "GLM_Image"
-      ],
-      "widgets_values_named": {
-        "filename_prefix": "GLM_Image"
-      }
+     "name": "GLMIMAGE_VAE",
+     "type": "GLMIMAGE_VAE",
+     "links": [
+      1
+     ]
     }
-  ],
-  "links": [
-    [
-      1,
-      1,
-      0,
-      4,
-      0,
-      "GLMIMAGE_VAE"
-    ],
-    [
-      2,
-      2,
-      0,
-      4,
-      1,
-      "GLMIMAGE_CLIP"
-    ],
-    [
-      3,
-      3,
-      0,
-      4,
-      2,
-      "GLMIMAGE_MODEL"
-    ],
-    [
-      4,
-      4,
-      0,
-      5,
-      0,
-      "IMAGE"
-    ]
-  ],
-  "floatingLinks": null,
-  "groups": [],
-  "definitions": null,
-  "config": {},
-  "extra": {
-    "ds": {
-      "scale": 1,
-      "offset": [
-        0,
-        0
-      ]
-    },
-    "reroutes": null
+   ],
+   "properties": {
+    "Node name for S&R": "GLMImageVAELoader"
+   },
+   "widgets_values": [
+    "[HF Hub] zai-org/GLM-Image",
+    "bf16",
+    "cuda",
+    true,
+    true,
+    false
+   ]
   },
-  "version": 0.4
+  {
+   "id": 2,
+   "type": "GLMImageCLIPLoader",
+   "pos": [
+    40,
+    240
+   ],
+   "size": [
+    320,
+    170
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "GLMIMAGE_CLIP",
+     "type": "GLMIMAGE_CLIP",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GLMImageCLIPLoader"
+   },
+   "widgets_values": [
+    "[HF Hub] zai-org/GLM-Image",
+    "bf16",
+    "cuda",
+    false
+   ]
+  },
+  {
+   "id": 3,
+   "type": "GLMImageModelLoader",
+   "pos": [
+    40,
+    420
+   ],
+   "size": [
+    320,
+    170
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "GLMIMAGE_MODEL",
+     "type": "GLMIMAGE_MODEL",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GLMImageModelLoader"
+   },
+   "widgets_values": [
+    "[HF Hub] zai-org/GLM-Image",
+    "bf16",
+    "cuda",
+    "sdpa",
+    false,
+    false
+   ]
+  },
+  {
+   "id": 4,
+   "type": "GLMImageSeparateSampler",
+   "pos": [
+    420,
+    40
+   ],
+   "size": [
+    360,
+    420
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "vae",
+     "type": "GLMIMAGE_VAE",
+     "link": 1
+    },
+    {
+     "name": "clip",
+     "type": "GLMIMAGE_CLIP",
+     "link": 2
+    },
+    {
+     "name": "model",
+     "type": "GLMIMAGE_MODEL",
+     "link": 3
+    },
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GLMImageSeparateSampler"
+   },
+   "widgets_values": [
+    "a friendly red panda, vivid, simple background",
+    "",
+    42,
+    "fixed",
+    50,
+    1.5,
+    1024,
+    1024,
+    1,
+    1.0,
+    false
+   ]
+  },
+  {
+   "id": 5,
+   "type": "SaveImage",
+   "pos": [
+    820,
+    40
+   ],
+   "size": [
+    420,
+    460
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 4
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "GLM_Image"
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   4,
+   0,
+   "GLMIMAGE_VAE"
+  ],
+  [
+   2,
+   2,
+   0,
+   4,
+   1,
+   "GLMIMAGE_CLIP"
+  ],
+  [
+   3,
+   3,
+   0,
+   4,
+   2,
+   "GLMIMAGE_MODEL"
+  ],
+  [
+   4,
+   4,
+   0,
+   5,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "note": "GLM-Image: VAE + text encoder + transformer loaders -> sampler -> Save Image. Turn allow_download on (tens of GB) or pick a local diffusers folder. 50 steps = the model card's value."
+ },
+ "version": 0.4
 }
