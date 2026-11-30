@@ -12,8 +12,8 @@ requires-python = ">=3.10"
 authors = [{ name = "Code2Collapse" }]
 dependencies = [
     "torch>=2.0",
-    "diffusers>=0.27",
-    "transformers>=4.40",
+    "diffusers>=0.37.0",  # first release with pipelines/glm_image (checked at tag)
+    "transformers>=5.0.0",  # first release with models/glm_image (checked at tag)
     "pillow>=10.0",
     "huggingface_hub>=0.23",
     "accelerate",
