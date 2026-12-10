@@ -143,6 +143,10 @@ For cross-pack chaining, the load order in the graph follows the user-mandated c
 - SDNQ-4bit variants ignore `negative_prompt`; the sampler logs a one-time note.
 - On stop or error, the sampler unloads all models, calls `mm.soft_empty_cache()`, runs `gc.collect()`, and clears the CUDA cache.
 
+## Fix 2026-12-10: settings read fresh
+
+- The "Never download models" setting: two quick saves of the settings file that carry the same file time are both picked up, instead of the first one sticking.
+
 ## License
 
 Apache-2.0 (see `LICENSE` if present, otherwise see repository for license).
