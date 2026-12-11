@@ -178,3 +178,7 @@ past the node edge: it shrinks to the panel and ends the text with "...". The fu
 Node panels from this pack were checked in both renderers, light and dark themes, two display scales and three zoom
 levels. Dim text, badges and chips now reach the WCAG contrast of 4.5:1, and the C2C colours apply wherever a panel is
 shown. Saved workflows are unchanged.
+
+## Shared C2C interface files synced (2026-12-12)
+
+- Nodes 2.0: C2C panels fill their row, a new node keeps the height it is shown with, and the ? help button sits in the node header instead of over the first control (shared files match ComfyUI-CustomNodePacks, L9.516). Saved workflows are unchanged.
