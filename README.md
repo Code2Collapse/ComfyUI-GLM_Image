@@ -147,6 +147,11 @@ For cross-pack chaining, the load order in the graph follows the user-mandated c
 
 - The "Never download models" setting: two quick saves of the settings file that carry the same file time are both picked up, instead of the first one sticking.
 
+## Shared editor window and text size (2026-12-11)
+
+- The shared C2C interface files match ComfyUI-CustomNodePacks again: the smallest labels are 11 px instead of 10 px (chart ticks, help badge, chips).
+- The shared editor window can now belong to a node: Cancel puts the old values back, Save is one undo step, and a node deleted while the window is open is reported instead of written. No node of this pack uses that yet. Saved workflows are unchanged.
+
 ## License
 
 Apache-2.0 (see `LICENSE` if present, otherwise see repository for license).
