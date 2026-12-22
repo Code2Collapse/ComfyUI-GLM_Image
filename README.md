@@ -154,7 +154,7 @@ For cross-pack chaining, the load order in the graph follows the user-mandated c
 
 ## License
 
-Apache-2.0 (see `LICENSE` if present, otherwise see repository for license).
+Apache-2.0 (see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md)).
 
 ## Accessibility update (2026-11-18)
 
