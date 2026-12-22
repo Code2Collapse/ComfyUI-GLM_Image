@@ -44,6 +44,24 @@ Restart ComfyUI. Nodes appear under `GLMImage/loaders` and `GLMImage/sampling`.
 
 ## Nodes
 
+GLM_Image registers **4 nodes**. Every node's parameters, defaults and tooltips are in [NODE_REFERENCE.md](NODE_REFERENCE.md), generated from the code, so it cannot drift. This list is generated from the same registration (`tools/c2c_readme_nodes.py` in the C2C workspace).
+
+### 🐺 C2C/🖼️ GLM Image/Loaders
+
+| Node | id | What it does |
+|---|---|---|
+| GLM-Image · Load CLIP (T5+VLM) | [`GLMImageCLIPLoader`](NODE_REFERENCE.md#glmimagecliploader) | Load ONLY the GLM-Image text and vision-language encoders: T5 text encoder + ByT5 tokenizer + GLM vision-language model + image processor. |
+| GLM-Image · Load MODEL (DiT) | [`GLMImageModelLoader`](NODE_REFERENCE.md#glmimagemodelloader) | Load ONLY the GLM-Image transformer (DiT) + scheduler. |
+| GLM-Image · Load VAE | [`GLMImageVAELoader`](NODE_REFERENCE.md#glmimagevaeloader) | Load ONLY the GLM-Image VAE (16-channel AutoencoderKL) from a diffusers folder. |
+
+### 🐺 C2C/🖼️ GLM Image/Sampling
+
+| Node | id | What it does |
+|---|---|---|
+| GLM-Image · Sampler (T2I/I2I) | [`GLMImageSeparateSampler`](NODE_REFERENCE.md#glmimageseparatesampler) | GLM-Image sampler. |
+
+## Node details
+
 ### GLM-Image · Load VAE (`GLMImageVAELoader`)
 
 Loads only the 16-channel `AutoencoderKL` from the chosen diffusers folder.
