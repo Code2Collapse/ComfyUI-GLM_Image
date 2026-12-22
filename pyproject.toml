@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "comfyui-glm-image"
-version = "0.13.3"
+version = "0.13.4"
 description = "ComfyUI nodes for GLM-Image model integration (loaders + samplers)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -24,6 +24,6 @@ Repository = "https://github.com/Code2Collapse/ComfyUI-GLM_Image"
 Issues = "https://github.com/Code2Collapse/ComfyUI-GLM_Image/issues"
 
 [tool.comfy]
-PublisherId = "Code2Collapse"
+PublisherId = "code2collapse"
 DisplayName = "ComfyUI-GLM_Image"
 Icon = "https://i.pinimg.com/736x/5d/52/19/5d5219ef27c1530bea027ff95d352e05.jpg"

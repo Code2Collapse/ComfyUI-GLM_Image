@@ -1,7 +1,7 @@
 # NOTICE — ComfyUI-GLM_Image
 
 Copyright (c) 2025-2026 Code2Collapse  
-License: MIT (see LICENSE)
+License: Apache License 2.0 (see LICENSE)
 
 This project integrates the following third-party components. Their licenses
 are reproduced below as required by the respective terms.
