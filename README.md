@@ -1,5 +1,7 @@
 # ComfyUI-GLM_Image
 
+> **[NODE_REFERENCE.md](NODE_REFERENCE.md)** lists all 4 nodes: every input with its type, default, range and what it does, and every output. It is generated from the code (2026-12-28, L10.13).
+
 > **Recent changes (2026-11-29).** Example workflow rebuilt to wire the GLM VAE/CLIP/MODEL loaders into the GLM sampler (it had fed core nodes it doesn't connect to); 50 steps per the model card. Every node has input + output tooltips.
 
 ComfyUI custom nodes for **GLM-Image** (Zhipu AI / `zai-org/GLM-Image` and SDNQ-quantized variants such as `Disty0/GLM-Image-SDNQ-4bit-dynamic`) via Hugging Face `diffusers`.
